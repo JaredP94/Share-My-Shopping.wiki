@@ -1,3 +1,5 @@
+These tests are run through the use of **Selenium**.
+
 The following is required to run integration tests in ```acceptanceTests.py```:
 
 ### Running test file:
